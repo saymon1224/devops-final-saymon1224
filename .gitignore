@@ -1,0 +1,4 @@
+#Ingnore all .env files
+*.env
+#Ingnore Python cache folders 
+__pycache__/
