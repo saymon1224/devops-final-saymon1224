@@ -1,1 +1,1 @@
-THEME = "light"
+THEME = "system-default"
